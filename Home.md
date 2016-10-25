@@ -2,4 +2,4 @@
 
 # Diagrama
 
- jogomario/Mario.png 
+![](Mario.png)
