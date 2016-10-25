@@ -1,1 +1,5 @@
-Welcome to the jogomario wiki!
+Padrão de Desenvolvimento STATE
+
+# Diagrama
+
+
