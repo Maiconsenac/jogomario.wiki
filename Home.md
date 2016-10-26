@@ -2,4 +2,4 @@
 
 # Diagrama
 
-[logo]: https://github.com/Maiconsenac/jogomario/blob/master/Mario.png
+![](https://github.com/Maiconsenac/jogomario/blob/master/Mario.png)
